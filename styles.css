@@ -1,0 +1,172 @@
+:root {
+  --primary-color: #2c3e50;
+  --accent-color: #2563eb;
+  --text-color: #333;
+  --light-text: #666;
+  --bg-color: #f8f9fa;
+  --container-bg: #ffffff;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    sans-serif;
+  line-height: 1.6;
+  color: var(--text-color);
+  background-color: var(--container-bg);
+  padding: 0;
+}
+
+.container {
+  max-width: 100%;
+  margin: 0;
+  background: var(--container-bg);
+  padding: 3rem 5%;
+  min-height: 100vh;
+  box-shadow: none;
+  border-radius: 0;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 3rem;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 2rem;
+}
+
+.header h1 {
+  color: var(--primary-color);
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.5px;
+}
+
+.header h2 {
+  color: var(--accent-color);
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.contact-info {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  color: var(--light-text);
+  font-size: 0.95rem;
+}
+
+.contact-info a {
+  color: var(--light-text);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.contact-info a:hover {
+  color: var(--accent-color);
+}
+
+/* Base Section Styles */
+.section {
+  margin-bottom: 2.5rem;
+}
+
+.section h3 {
+  color: var(--primary-color);
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+}
+
+.section h3::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 2px;
+  background: var(--accent-color);
+  margin-left: 1rem;
+  flex-grow: 0;
+}
+
+p {
+  margin-bottom: 1rem;
+  color: #444;
+}
+
+/* Job & Project Items */
+.job,
+.project,
+.edu-item {
+  margin-bottom: 1.5rem;
+}
+
+.job-header,
+.project-header,
+.edu-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.25rem;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+
+h4 {
+  font-size: 1.1rem;
+  color: #1a202c;
+  font-weight: 600;
+}
+
+.date {
+  color: var(--light-text);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.company,
+.school {
+  color: var(--accent-color);
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.edu-details {
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 0.5rem;
+}
+
+/* Skills */
+.skills-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.skill-category {
+  font-size: 0.95rem;
+}
+
+.skill-category strong {
+  color: var(--primary-color);
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
